@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Hub - Photography Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">📸 Photo Hub</div>
+            <nav class="nav">
+                <a href="#gallery">Gallery</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Photo Hub</h1>
+            <p>A modern photography portfolio showcasing beautiful images</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <h2>Photo Gallery</h2>
+            
+            <!-- Filter Buttons -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Photos</button>
+                <button class="filter-btn" data-filter="nature">Nature</button>
+                <button class="filter-btn" data-filter="portrait">Portrait</button>
+                <button class="filter-btn" data-filter="urban">Urban</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid" id="gallery-grid">
+                <!-- Photos will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Full Image View -->
+    <div class="modal" id="image-modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <img class="modal-image" id="modal-image" src="" alt="Full size image">
+            <div class="modal-info">
+                <h3 id="modal-title"></h3>
+                <div class="modal-buttons">
+                    <button class="btn btn-download" id="modal-download">📥 Download</button>
+                    <button class="btn btn-share" id="modal-share">📤 Share</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2>About Photo Hub</h2>
+            <p>Photo Hub is a modern photography portfolio platform that allows photographers to showcase their work and share their passion for visual storytelling.</p>
+            <div class="features">
+                <div class="feature">
+                    <h3>🎨 Beautiful Gallery</h3>
+                    <p>Browse stunning photography organized by category</p>
+                </div>
+                <div class="feature">
+                    <h3>📥 Easy Download</h3>
+                    <p>Download high-quality photos with a single click</p>
+                </div>
+                <div class="feature">
+                    <h3>📤 Social Sharing</h3>
+                    <p>Share your favorite photos on social media</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <form class="contact-form" id="contact-form">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Photo Hub. All rights reserved.</p>
+            <p>Built with ❤️ for photography lovers</p>
+        </div>
+    </footer>
+
+    <!-- Notification -->
+    <div class="notification" id="notification"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
